@@ -1,61 +1,18 @@
 <!doctype html>
 <html lang="pt">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102b46">
-  <meta name="description" content="Sistema de reservas de viagens da NAGI INVESTIMENTOS.">
-  <title>NAGI INVESTIMENTOS | Reservas de viagens</title>
-  <link rel="stylesheet" href="./style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b32"><meta name="description" content="Plataforma demonstrativa de reservas da Quimenci Transportes.">
+<title>QUIMENCI | Reservas de viagens</title><link rel="stylesheet" href="./style.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="./" aria-label="NAGI Investimentos início"><span>NAGI</span><small>INVESTIMENTOS</small></a>
-    <nav><a href="#pesquisar">Reservar viagem</a><a href="#como-funciona">Como funciona</a></nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-copy">
-        <span class="eyebrow">TRANSPORTE • RESERVAS • VIAGENS</span>
-        <h1>Viaje com tranquilidade.<br><em>A sua viagem começa aqui.</em></h1>
-        <p>Consulte horários, escolha o seu lugar e gere o comprovativo da sua reserva.</p>
-        <a class="hero-cta" href="#pesquisar">Pesquisar viagens <span>→</span></a>
-      </div>
-      <div class="hero-card">
-        <div class="route-icon">↗</div>
-        <span>DESTINOS DE DEMONSTRAÇÃO</span>
-        <strong>Pemba <b>⇄</b> Nampula</strong>
-        <small>Mais rotas serão adicionadas.</small>
-      </div>
-    </section>
-
-    <section class="content" id="pesquisar">
-      <div class="section-heading"><div><span class="eyebrow dark">PLANEIE A SUA VIAGEM</span><h2>Pesquisar viagens</h2></div><span class="demo-label">MODO DE SIMULAÇÃO</span></div>
-      <div class="search-panel">
-        <label>Origem<select id="origin"><option value="Pemba">Pemba</option><option value="Nampula">Nampula</option></select></label>
-        <button class="swap" id="swap" type="button" aria-label="Trocar origem e destino">⇄</button>
-        <label>Destino<select id="destination"><option value="Nampula">Nampula</option><option value="Pemba">Pemba</option></select></label>
-        <label>Data da viagem<input id="travelDate" type="date"></label>
-        <button class="search-btn" id="searchBtn" type="button">Pesquisar viagens</button>
-      </div>
-
-      <div class="results-head"><h3>Viagens disponíveis</h3><span id="resultCount">A carregar opções...</span></div>
-      <div id="tripResults" class="trip-results" aria-live="polite"></div>
-      <div id="bookingArea"></div>
-      <div id="ticketArea"></div>
-    </section>
-
-    <section class="how" id="como-funciona">
-      <span class="eyebrow dark">SIMPLES E DIRECTO</span><h2>Como funciona</h2>
-      <div class="steps">
-        <article><b>01</b><h3>Pesquise</h3><p>Escolha a origem, o destino e a data da viagem.</p></article>
-        <article><b>02</b><h3>Reserve</h3><p>Indique os dados do passageiro e seleccione o lugar.</p></article>
-        <article><b>03</b><h3>Receba o comprovativo</h3><p>Consulte e imprima o resumo da reserva criada.</p></article>
-      </div>
-    </section>
-  </main>
-  <footer><strong>NAGI INVESTIMENTOS</strong><span>Protótipo demonstrativo. Reservas e pagamentos não são reais.</span></footer>
-  <script src="./app.js" defer></script>
-</body>
-</html>
+<header class="topbar"><a class="brand" href="./"><span>QUIMENCI</span><small>TRANSPORTES</small></a><nav><a href="#pesquisar">Reservar viagem</a><a href="#rotas">Rotas nacionais</a><a href="#como-funciona">Como funciona</a></nav></header>
+<main>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">TRANSPORTE • RESERVAS • VIAGENS</span><h1>A sua viagem.<br><em>Com destino certo.</em></h1><p>Consulte percursos, horários, tarifas e escolha o seu lugar no autocarro.</p><a class="hero-cta" href="#pesquisar">Pesquisar viagens <span>→</span></a></div><div class="hero-card"><div class="route-icon">↗</div><span>REDE NACIONAL</span><strong>Moçambique <b>⇄</b> Quimenci</strong><small>Protótipo de demonstração</small></div></section>
+<section class="content" id="pesquisar"><div class="section-heading"><div><span class="eyebrow dark">PLANEIE A SUA VIAGEM</span><h2>Pesquisar viagens</h2></div><span class="demo-label">MODO DE SIMULAÇÃO</span></div>
+<div class="search-panel"><label>Origem<select id="origin"></select></label><button class="swap" id="swap" type="button" aria-label="Trocar origem e destino">⇄</button><label>Destino<select id="destination"></select></label><label>Data da viagem<input id="travelDate" type="date"></label><button class="search-btn" id="searchBtn" type="button">Pesquisar viagens</button></div>
+<div class="notice"><strong>Informação de tarifas:</strong> os preços oficiais da Quimenci e os dois horários exactos ainda precisam de confirmação. Não serão substituídos por preços de outras transportadoras.</div>
+<div class="results-head"><h3>Opções de viagem</h3><span id="resultCount">Seleccione o percurso</span></div><div id="tripResults" class="trip-results" aria-live="polite"></div><div id="bookingArea"></div><div id="ticketArea"></div></section>
+<section class="content" id="rotas"><div class="section-heading"><div><span class="eyebrow dark">COBERTURA NACIONAL</span><h2>Províncias e destinos</h2></div></div><p class="muted">A lista permite preparar pesquisas entre capitais provinciais. A existência de cada carreira precisa de validação pela Quimenci.</p><div id="provinceGrid" class="province-grid"></div></section>
+<section class="how" id="como-funciona"><span class="eyebrow dark">SIMPLES E DIRECTO</span><h2>Como funciona</h2><div class="steps"><article><b>01</b><h3>Pesquise</h3><p>Escolha origem, destino e data.</p></article><article><b>02</b><h3>Escolha o lugar</h3><p>Veja o autocarro de cima e seleccione um assento livre.</p></article><article><b>03</b><h3>Comprovativo</h3><p>Gere um comprovativo demonstrativo da reserva.</p></article></div></section>
+</main><footer><strong>QUIMENCI TRANSPORTES</strong><span>Protótipo independente. Não representa confirmação de reserva, tarifa ou operação oficial.</span></footer><script src="./app.js" defer></script></body></html>
