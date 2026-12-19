@@ -1,0 +1,6 @@
+{
+  "appId": "mz.co.nagi.reservas",
+  "appName": "NAGI INVESTIMENTOS",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
