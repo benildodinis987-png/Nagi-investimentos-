@@ -32,7 +32,7 @@ function confirmBooking(e){
  const list=bookings();if(list.some(b=>b.tripKey===tripKey(selectedTrip)&&b.seat===selectedSeat)){alert("Este lugar já foi reservado nesta simulação. Escolha outro.");openBooking(selectedTrip);return}
  const code="NAG"+Date.now().toString().slice(-8);
  const booking={code,name:$("passengerName").value.trim(),phone:$("passengerPhone").value.trim(),payment:$("payment").value,from:selectedTrip.from,to:selectedTrip.to,date:selectedTrip.date,depart:selectedTrip.depart,arrive:selectedTrip.arrive,price:selectedTrip.price,seat:selectedSeat,tripKey:tripKey(selectedTrip),createdAt:new Date().toISOString(),status:"Pendente"};
- list.push(booking);saveBookings(list);showTicket(booking);search();
+ list.push(booking);saveBookings(list);search();showTicket(booking);
 }
 function showTicket(b){
  $("bookingArea").innerHTML="";
